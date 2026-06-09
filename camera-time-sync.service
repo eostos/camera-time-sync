@@ -1,0 +1,14 @@
+[Unit]
+Description=Camera Time Sync for Hikvision and Vivotek
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Downloads/camera-time-sync
+ExecStart=%h/Downloads/camera-time-sync/camera-time-sync.sh --daemon
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target

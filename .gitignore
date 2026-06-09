@@ -1,0 +1,5 @@
+camera-time-sync.conf
+camera-time-sync.log
+camera-time-sync.pid
+camera-time-reports/
+*.tmp

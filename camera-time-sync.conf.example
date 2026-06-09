@@ -1,0 +1,7 @@
+# enabled|vendor|name|url|username|password|timezone|rtsp_url
+#
+# vendor: hikvision o vivotek
+# Mantenga el archivo real con permisos 600 porque contiene contraseñas.
+
+1|hikvision|Carril 8 AVC|http://10.70.70.31|admin|clave|America/Mexico_City|rtsp://admin:clave@10.70.70.31:554/Streaming/Channels/101
+1|vivotek|Carril 8 LPR|http://10.70.70.33|root|clave|America/Mexico_City|rtsp://root:clave@10.70.70.33:554/live1s1.sdp
